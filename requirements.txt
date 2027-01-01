@@ -1,0 +1,15 @@
+comtradeapicall
+cryptography
+google-genai
+ipykernel
+matplotlib
+nbclient
+nbformat
+numpy
+pandas
+plotly
+pymysql
+python-dotenv
+scikit-learn
+sqlalchemy
+streamlit

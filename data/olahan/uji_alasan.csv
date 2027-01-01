@@ -1,0 +1,20 @@
+﻿skenario,status,partner,hs_code,alasan
+1. Tanpa data 2025,Keluar,China,3823,Peringkat 4 → 7. Terutama karena nilai pertumbuhan 90 → 80 dari 100.
+1. Tanpa data 2025,Keluar,USA,3823,Peringkat 11 → 28. Terutama karena nilai pertumbuhan 84 → 66 dari 100.
+1. Tanpa data 2025,Masuk,China,2702,Peringkat 7 → 4. Terutama karena nilai konsistensi 41 → 53 dari 100.
+1. Tanpa data 2025,Masuk,Rep. of Korea,2701,Peringkat 14 → 13. Terutama karena nilai konsistensi 30 → 38 dari 100.
+2. Satu nilai naik 100%,Ringkasan,,,"Daftar berubah di 35 dari 812 percobaan. Di 23 percobaan, yang naik justru nilai produk rekomendasi yang akhirnya keluar; 18 di antaranya karena lonjakan itu membuat volatilitasnya melewati 0,5. Di 12 percobaan lain, pasangan lain yang naik dan mengubah urutan."
+3. Tanpa konsistensi,Keluar,China,3823,Peringkat 4 → 5. Tergeser perubahan peringkat pasangan lain.
+3. Tanpa konsistensi,Keluar,Japan,7501,"Peringkat 9 → 22. Kuat di konsistensi (85 dari 100), jadi rugi saat indikator itu dihapus."
+3. Tanpa konsistensi,Keluar,USA,3823,Peringkat 11 → 19. Tergeser perubahan peringkat pasangan lain.
+3. Tanpa konsistensi,Masuk,China,2702,"Peringkat 7 → 4. Lemah di konsistensi (41 dari 100), jadi untung saat indikator itu dihapus."
+3. Tanpa konsistensi,Masuk,Rep. of Korea,2701,"Peringkat 14 → 9. Lemah di konsistensi (30 dari 100), jadi untung saat indikator itu dihapus."
+3. Tanpa konsistensi,Masuk,USA,1511,"Peringkat 28 → 14. Lemah di konsistensi (28 dari 100), jadi untung saat indikator itu dihapus."
+3. Tanpa nilai,Keluar,Japan,7501,"Peringkat 9 → 25. Kuat di nilai ekspor (83 dari 100), jadi rugi saat indikator itu dihapus."
+3. Tanpa nilai,Keluar,USA,3823,Peringkat 11 → 12. Tergeser perubahan peringkat pasangan lain.
+3. Tanpa nilai,Keluar,USA,6403,"Peringkat 12 → 36. Kuat di nilai ekspor (82 dari 100), jadi rugi saat indikator itu dihapus."
+3. Tanpa nilai,Masuk,India,8544,"Peringkat 22 → 1. Lemah di nilai ekspor (15 dari 100), jadi untung saat indikator itu dihapus."
+3. Tanpa nilai,Masuk,India,8443,"Peringkat 30 → 4. Lemah di nilai ekspor (23 dari 100), jadi untung saat indikator itu dihapus."
+3. Tanpa nilai,Masuk,Japan,6403,"Peringkat 17 → 6. Lemah di nilai ekspor (41 dari 100), jadi untung saat indikator itu dihapus."
+3. Tanpa pertumbuhan,Keluar,USA,3823,"Peringkat 11 → 27. Kuat di pertumbuhan (84 dari 100), jadi rugi saat indikator itu dihapus."
+3. Tanpa pertumbuhan,Masuk,India,1511,"Peringkat 27 → 11. Lemah di pertumbuhan (40 dari 100), jadi untung saat indikator itu dihapus."

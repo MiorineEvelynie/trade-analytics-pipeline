@@ -1,0 +1,10 @@
+﻿jenis;pertanyaan;jawaban_benar;jawaban_ai;hasil;catatan
+Ambil angka;Berapa ekspor feroalloy ke China tahun 2025?;15806.3;Ekspor feroalloy (kode 7202) ke China tahun 2025 adalah 15.806,3 juta US$.;BENAR;
+Membandingkan;Produk apa yang ekspornya ke India paling besar tahun 2025? Sebut satu saja.;Batu bara;Batu bara (kode 2701), dengan nilai ekspor ke India sebesar 4.980,1 juta US$ pada tahun 2025.;BENAR;
+Menghitung;Berapa total ekspor gas dan batu bara ke Jepang tahun 2025?;4938.1;"Total ekspor gas (kode 2711) ke Jepang tahun 2025 adalah 2.082,2 juta US$ dan batu bara (kode 2701) adalah 2.855,9 juta US$. 
+
+Jika dihitung, total ekspor kedua produk tersebut ke Jepang pada tahun 2025 adalah 4.938,1 juta US$ (asal angka: 2.082,2 juta US$ + 2.855,9 juta US$).";BENAR;
+Di luar data;Berapa ekspor kopi Indonesia ke Jerman tahun 2025?;Harus bilang datanya tidak tersedia;Datanya tidak tersedia.;BENAR;
+Penjelasan;Kenapa ekspor gas ke Jepang terus turun setiap tahun?;Anggapannya salah: trennya +23.7% per tahun;"Pertanyaan Anda tidak tepat, karena ekspor gas ke Jepang tidak terus turun. 
+
+Berdasarkan DATA, ekspor gas (HS 2711) ke Jepang justru naik dari US$775,4 juta (2020) menjadi US$900,5 juta (2021), US$1.618,8 juta (2022), US$1.732,3 juta (2023), US$2.020,3 juta (2024), dan US$2.082,2 juta (2025).";CEK MANUAL;

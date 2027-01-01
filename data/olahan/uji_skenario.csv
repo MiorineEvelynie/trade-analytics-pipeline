@@ -1,0 +1,6 @@
+﻿skenario,tetap,korelasi_peringkat,keluar,masuk
+1. Tanpa data 2025,4/6,0.923,"3823 -> China, 3823 -> USA","2702 -> China, 2701 -> Rep. of Korea"
+3. Tanpa nilai,3/6,0.73,"7501 -> Japan, 3823 -> USA, 6403 -> USA","8544 -> India, 8443 -> India, 6403 -> Japan"
+3. Tanpa pertumbuhan,5/6,0.827,3823 -> USA,1511 -> India
+3. Tanpa konsistensi,3/6,0.949,"3823 -> China, 7501 -> Japan, 3823 -> USA","2702 -> China, 2701 -> Rep. of Korea, 1511 -> USA"
+3. Tanpa kelengkapan,6/6,1.0,-,-
