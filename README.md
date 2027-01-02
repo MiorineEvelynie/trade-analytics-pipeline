@@ -49,7 +49,10 @@ Kalau data sudah ada di MySQL: `python jalankan_semua.py --mulai 4`
 
 ## Penggunaan AI
 
-| Alat | Tujuan | Bagian yang dibantu | Verifikasi dan perubahan |
-|---|---|---|---|
-| Claude | Menyusun kode dan metode | Script akuisisi, preprocessing, skor, clustering, uji skenario, dashboard, chatbot, README | (isi sendiri: apa yang kamu cek dan ubah) |
-| Gemini | Menjawab pertanyaan di dashboard | Halaman Tanya AI | Dibandingkan dengan hitungan database lewat `AI_uji.py` |
+| Alat | Tujuan | Bagian yang dibantu | Verifikasi | Perubahan |
+|---|---|---|---|---|
+| Claude | Menyusun script akuisisi | Notebook 2 dan 3 | Mengecek jumlah baris, log, dan duplikat | Daftar 30 produk usulan AI diganti dengan hasil seleksi dari data |
+| Claude | Menyusun analisis | Notebook 4, 5, dan 6 | Memeriksa titik anomali di grafik cluster (HS 8543 ke Jepang) dan data tahunannya | Menambah perbandingan algoritma dan tuning, memperjelas nama kelompok |
+| Claude | Membuat dashboard | `dashboard_app.py` | Mencocokkan angka dengan output notebook | Halaman Rekomendasi dirancang ulang, alasan perubahan skenario ditambahkan |
+| Claude | Membuat chatbot dan pengujiannya | `AI_app.py`, `AI_uji.py` | Tiga kali uji terhadap hitungan database | Aturan AI diperbaiki dua kali setelah ditemukan jawaban yang salah |
+| Gemini | Menjawab pertanyaan pengguna | Halaman Tanya AI | Dibandingkan dengan hitungan database | – |
